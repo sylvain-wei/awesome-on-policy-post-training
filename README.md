@@ -308,6 +308,7 @@ Why post-training moved from offline imitation (*an expert's map*) to learner-ge
 - **[MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e045c55a71fb4fc04d9a20579415247d-Abstract-Conference.html)**. *Kaiyan Zhang et al.* (`ICLR 2026`)
 - **MHGPO** — [End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning](https://arxiv.org/abs/2506.02718). *Guanzhong Chen et al.* (`arXiv:2506.02718, 2025`)
 - **[MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234)**. *Yuhan Sun et al.* (`arXiv:2610.23234, 2026`)
+- **NeuroMAS** — [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757). *Haoran Lu et al.* (`STAI-X 2026`)
 - **SPIRAL (Zero-Sum RAE)** — [SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2506.24119). *Bo Liu et al.* (`ICLR 2026`)
 
 <p align="right"><a href="#readme-top">↑ Back to Top</a></p>
