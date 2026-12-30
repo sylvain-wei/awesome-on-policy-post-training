@@ -132,6 +132,7 @@ Why post-training moved from offline imitation (*an expert's map*) to learner-ge
 - **GRPO** — [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://arxiv.org/abs/2402.03300). *Zhihong Shao et al.* (`arXiv:2402.03300, 2024`)
 - **Dr. GRPO** — [Understanding R1-Zero-Like Training: A Critical Perspective](https://arxiv.org/abs/2503.20783). *Zichen Liu et al.* (`Conference on Language Modeling 2025`)
 - **MaxRL** — [Maximum Likelihood Reinforcement Learning](https://arxiv.org/abs/2602.02710). *Fahim Tajwar et al.* (`arXiv:2602.02710, 2026`)
+- **TailRL** — [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987). *Shrinivas Ramasubramanian et al.* (`arXiv:2609.02987, 2026`)
 - **REINFORCE+ReBN** — [GEM: A Gym for Agentic LLMs](https://arxiv.org/abs/2510.01051). *Zichen Liu et al.* (`arXiv:2510.01051, 2025`)
 
 #### Multi-Turn & Process Credit
